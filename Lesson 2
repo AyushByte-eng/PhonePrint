@@ -1,0 +1,63 @@
+PhonePrint – Chapter 02
+
+Flutter Setup & Mobile App Foundation
+
+Introduction
+
+In Chapter 01, I introduced PhonePrint, a project focused on exploring smartphone-based biometric authentication for Windows laptops.
+
+In this chapter, I am starting the practical development journey by configuring Flutter and establishing the foundation of the mobile application.
+
+Objectives
+
+- Configure Flutter and Dart.
+- Set up Android development tools.
+- Create the PhonePrint Flutter project.
+- Understand Flutter project architecture.
+- Develop the initial application interface.
+
+Technologies
+
+- Flutter
+- Dart
+- Android Studio
+- Visual Studio Code
+- Git & GitHub
+
+Development Steps
+
+1. Configure Flutter SDK.
+2. Verify Flutter using "flutter doctor".
+3. Set up Android SDK and accept licenses.
+4. Create the PhonePrint project.
+5. Organize the application structure.
+6. Build the initial UI.
+
+Project Architecture
+
+The planned PhonePrint architecture consists of:
+
+- Flutter/Dart mobile application.
+- Android BiometricPrompt and Keystore.
+- iOS LocalAuthentication and Secure Enclave.
+- Windows Agent using C#/.NET.
+- ECDSA-based challenge-response authentication.
+
+Biometric data should remain on the user's device and must never be transmitted to the laptop.
+
+Current Progress
+
+- Flutter environment setup.
+- Initial project creation.
+- Mobile application structure.
+- Initial UI development.
+
+Next Chapter
+
+Chapter 03 – UI Development & Biometric Authentication
+
+The next chapter will focus on designing the application interface and exploring native mobile biometric authentication.
+
+---
+
+PhonePrint – Building a smarter and more secure authentication experience.
